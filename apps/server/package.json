@@ -1,0 +1,17 @@
+{
+  "name": "@folio/server",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file-if-exists=../../.env --watch --watch-path=src --watch-path=../../packages/shared/src src/index.ts",
+    "start": "node --env-file-if-exists=../../.env src/index.ts",
+    "typecheck": "tsc --noEmit -p .",
+    "import:assetboard": "node --env-file-if-exists=../../.env scripts/import-assetboard.ts"
+  },
+  "dependencies": {
+    "@folio/shared": "*",
+    "@hono/node-server": "^1.19.0",
+    "hono": "^4.10.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "@folio/cli",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "bin": { "folio": "./bin/folio.js" },
+  "scripts": { "typecheck": "tsc --noEmit -p ." },
+  "dependencies": { "@folio/shared": "*" }
+}

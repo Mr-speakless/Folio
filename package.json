@@ -1,0 +1,23 @@
+{
+  "name": "folio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": ["apps/*", "packages/*"],
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "dev": "node scripts/dev.ts",
+    "dev:web": "npm run dev -w @folio/web",
+    "dev:server": "npm run dev -w @folio/server",
+    "build": "npm run build -w @folio/web",
+    "start": "npm run start -w @folio/server",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "oxlint",
+    "folio": "node packages/cli/src/index.ts"
+  },
+  "devDependencies": {
+    "oxlint": "^1.94.0",
+    "typescript": "~7.0.2",
+    "@types/node": "^26.6.6"
+  }
+}
